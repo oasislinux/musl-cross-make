@@ -20,7 +20,7 @@ include:
   os: ubuntu-24.04-arm
 
 - target: arm-linux-musleabihf
-  gcc_config: --enable-libsanitizer
+  gcc_config: --enable-libsanitizer --with-arch=armv7-a --with-fpu=neon
 - target: x86_64-linux-musl
   gcc_config: --enable-libsanitizer
 - target: aarch64-linux-musl
